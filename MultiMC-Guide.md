@@ -9,6 +9,7 @@ Once installed open multimc once open you can proceed
 then you click create instance top left and you will be shown a screen like this
 
 <img src=https://i.gyazo.com/209743998e750a8751b69731efa30349.png>
+
 put a name for the pack in the top box, then click the button with 3 dots on it
 and select 1.10.2, then click ok
 
