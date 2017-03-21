@@ -33,6 +33,7 @@ then click close bottom right
 
 Now right click your foolcraft instance again and select instance folder which will bring up something like this
 <img src=https://i.gyazo.com/d2c365ba86d3fefb66e97708818b3fa9.png>
+
 then double click the minecraft folder and you will be presented with this
 <img src=https://i.gyazo.com/6d478661e47370c5d0325f5d162cfe96.png>
 
