@@ -33,7 +33,7 @@ New window will pop up (you may have to click refresh) then you will have someth
 
 <img src=https://i.gyazo.com/2d07514951fa7e82b42e8a1487620fa0.png>
 
-select the version I have highlighted in my picture then click ok
+select this version `forge-1.10.2-12.18.3.2281`
 
 while in this settings menu click on settings on the left-hand side and you will see this
 
